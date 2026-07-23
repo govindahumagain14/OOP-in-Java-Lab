@@ -1,0 +1,21 @@
+
+Java - Lab 2 - Demonstrate Comments, Type Conversion, Constants and Strings. 
+---------------------------------------------------------
+
+Q1) Java Program To Illustrate Comments.
+
+Q2) Java Program To Convert int to double.
+
+Q3) Java Program To Convert double to int.
+
+Q4) Java Program To convert char type variables to int and Vice Versa.
+
+Q5) Java Program To Illustrate Constants. (Calculate Area of Circle.)
+
+Q6) Java Program To Create a String Using Literal and New Keyword.
+
+Q7) Java String Operations - Java Program To Get the Length of a String.
+
+Q8) Java String Operations - Java Program To Join Two Java Strings.
+
+Q9) Java String Operations - Java Program To Convert String to Uppercase and Lowercase.

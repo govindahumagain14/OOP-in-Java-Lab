@@ -1,0 +1,26 @@
+
+Java - Lab 3 - Create and Demonstrate Programs Using Operators and Control Statements.
+-------------------------------------------------------------------------------
+
+Q1) Java Program To Demonstrate Arithmetic, Relational, Logical, and Assignment Operators.
+
+Q2) Java Program To Demonstrate Unary (Increment and Decrement) Operators. (++, --)
+
+Q3) Java Program to Check Whether a Number Entered By User is Even or Odd.
+	a) using if...else statement
+	b) using ternary operator
+
+Q4) Java Program to Check Whether a Number Entered By User Is Positive, Negative or Zero using if...else if statement. 
+
+Q5) Java Program to Find the Largest Among Three Numbers.
+	a) using if...else if ladder
+	b) using nested if..else statement
+
+Q6) Java Program to Make a Simple Calculator Using switch...case.
+
+Q7) Java Program to Swap Two Numbers
+	a) Using a Temporary Variable
+	b) Without Using Temporary Variable i.e., Using Arithmetic (Sum and Difference)
+
+
+

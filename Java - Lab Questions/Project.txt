@@ -1,0 +1,24 @@
+
+ATM Machine Project in java
+---------------------------
+
+1. Validate the user through ATM Number and Pin Number.
+2. User should be able to perform below Operation.
+	1.View Available Balance
+	2.Withdraw Amount
+	3.Deposit Amount
+	4.View Ministatement
+	5.Exit
+
+
+Simple Banking Project in Java 
+-------------------------------
+
+
+Currency Converter project in java
+----------------------------------
+
+
+
+ 
+

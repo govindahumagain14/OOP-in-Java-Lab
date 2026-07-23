@@ -1,0 +1,9 @@
+
+Java - Lab 8 - Create and Demonstrate Programs Using interface.
+---------------------------------------------------------------
+
+Q1) Java Program for Extending Interfaces and Implementing Interfaces.
+
+Q2) Java Programs for Accessing Interface Variables.
+
+

@@ -1,0 +1,35 @@
+ 
+Java - Lab 4 - Create and Demonstrate Programs Using loops, methods and arrays.
+------------------------------------------------------------------------------
+
+Q1) Java Program to Display numbers from 1 to N (Natural Numbers) using 
+
+	for loop, while loop and do-while loop. (Ask user to input N Value)
+
+Q2) Java Program to Calculate the Sum of N Natural Numbers. 
+
+Q3) Java Program to Find Factorial of a Number entered by user.
+
+Q4) Java Program to Display Fibonacci Series upto nth terms.
+
+Q5) Java Program to print half pyramid using *.
+
+	*
+	* *
+	* * *
+	* * * *
+	* * * * *
+
+Q6) Java Program to Demonstrate method. 
+	(Print "Hello Java Programmer" using method - instance and static)
+
+Q7) Java Program to Print an Array using for and foreach loop. 
+	(Program for array declaration, initialization and array traversal) 
+
+Q8) Java Program to Calculate Sum and Average of elements of an Array. (Ask User to input array elements)
+
+Q9) Java Program to Find Largest Element of an Array. 
+
+Q10) Java Program to Find sum of all even and odd elements of an array. (Ask User to input array elements)
+
+

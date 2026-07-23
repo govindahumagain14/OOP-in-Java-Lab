@@ -1,0 +1,9 @@
+
+Java - Lab 12 - Create and Demonstrate I/O Programs. 
+----------------------------------------------------
+
+Q1) Java Program To Write Data To a File. (Using FileOutputStream Class and FileWriter Class)
+
+Q2) Java Program To Read Data From a File. (Using FileInputStream Class and FileReader Class)
+
+

@@ -1,0 +1,17 @@
+
+Java - Lab 5 - Create and Demonstrate Programs Using Class, object, methods and constructor.
+--------------------------------------------------------------------------------------------
+
+Q1) Java Program to add two numbers using class and object.
+
+Q2) Java Program to demonstrate method parameters. (print name and age)
+
+Q3) Java Program to Access private members of a class.
+	(Access private fields using getter and setter methods)
+
+Q4) Java Program to demonstrate constructor. (Calculate Area of Rectangle)
+
+Q5) Java Program to demonstrate Call by value.
+
+
+

@@ -1,0 +1,25 @@
+ 
+Java - Lab 1 - Install Java Tools and Demonstrate Java program structure, Syntax, Variables and Datatypes.
+---------------------------------------------------------------------------------------------------
+
+Q1) Java Program to Print "Hello World!".
+
+Q2) Java Program to Add Two Integers.
+
+Q3) Java Program to Print an Integer (Entered by the User).
+
+Q4) Java Program to Add Two Integers Entered by the User.
+
+Q5) Java Program to Multiply two Floating Point Numbers.
+
+Q6) Java Program to Get Input of Different Datatypes from the User. (Using Scanner Class).
+
+Q7) Java Program to Find ASCII Value of a character.
+
+
+
+
+
+
+
+

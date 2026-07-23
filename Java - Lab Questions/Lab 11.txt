@@ -1,0 +1,9 @@
+
+Java - Lab 11 - Create and Demonstrate Programs for concept of multithreading.
+-----------------------------------------------------------------------------
+
+Q1) Java Program To Create a Thread By Extending Thread class.
+
+Q2) Java Program To Create a Thread By Using/Implementing Runnable interface.
+
+Q3) Java Program To Demonstrate Thread Priorities.

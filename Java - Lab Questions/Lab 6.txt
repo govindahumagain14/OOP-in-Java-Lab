@@ -1,0 +1,11 @@
+
+Java - Lab 6 - Create and Demonstrate Programs Using Inheritance.
+-----------------------------------------------------------------
+
+Q1) Java Program Using Single Inheritance.
+
+Q2) Java Program Using Multilevel Inheritance.
+
+Q3) Java Program Using Hierarchical Inheritance.
+
+
